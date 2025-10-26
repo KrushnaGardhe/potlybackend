@@ -13,11 +13,7 @@ dotenv.config();
 // const dburl = process.env.MONGODB_URI;
 const connectDB = async () => {
   try {
-    // console.log(dburl);
-    // IMPORTANT: Replace 'ecomm_artisan_db' if you use a different database name
-    // let kanta='mongodb+srv://krushnagardhe988_db_user:UZKYIcqRN9qPrGnR@potlydata.eyfwseo.mongodb.net/?appName=potlydata';
-    // console.log(kanta);
-    // In a real environment, you'd load this URI from process.env
+    
     await mongoose.connect(process.env.MONGODB_URI);
 
     console.log('MongoDB Connected successfully!');
